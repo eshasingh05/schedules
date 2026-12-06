@@ -22,12 +22,12 @@ body {
 main {
 	max-width: 640px;
 	margin: auto;
-	padding: 24px 22px;
+	padding: 12px 18px;
 }
 
 header {
 	text-align: center;
-	margin-bottom: 18px;
+	margin-bottom: 9px;
 }
 
 header::before {
@@ -36,7 +36,7 @@ header::before {
 	letter-spacing: .35em;
 	font-size: 19px;
 	display: block;
-	margin-bottom: 8px;
+	margin-bottom: 3px;
 }
 
 h1, h2 {
@@ -75,9 +75,9 @@ nav {
 	display: grid;
 	grid-template-columns: repeat(7, 1fr);
 	gap: 4px;
-	padding: 8px 0;
+	padding: 4px 0;
 	border-block: 1px solid var(--line);
-	margin-bottom: 18px;
+	margin-bottom: 9px;
 }
 
 button {
@@ -114,23 +114,7 @@ button:focus-visible {
 	align-items: center;
 	justify-content: space-between;
 	gap: 10px;
-}
-
-.progress {
-	height: 3px;
-	background: var(--line);
-	margin-top: 14px;
-	overflow: hidden;
-}
-
-#bar {
-	height: 100%;
-	background: var(--red);
-}
-
-#progressText {
-	font-size: 11px;
-	margin-bottom: 12px;
+	margin-bottom: 8px;
 }
 
 ol {
@@ -144,7 +128,7 @@ li {
 	display: grid;
 	grid-template-columns: 86px 1fr;
 	gap: 10px;
-	padding: 9px 10px;
+	padding: 5px 10px;
 	border-bottom: 1px solid var(--line);
 }
 
@@ -181,7 +165,7 @@ footer {
 	color: var(--red);
 	font-family: Georgia, serif;
 	font-style: italic;
-	margin: 22px 0 0;
+	margin: 10px 0 0;
 }
 
 footer::before {
@@ -193,7 +177,7 @@ footer::before {
 
 @media (max-width: 420px) {
 	main {
-		padding: 18px 12px;
+		padding: 10px 12px;
 	}
 
 	nav {
@@ -207,112 +191,7 @@ footer::before {
 
 	li {
 		grid-template-columns: 72px 1fr;
-		padding: 8px 7px;
+		padding: 5px 7px;
 		gap: 6px;
-	}
-}
-
-/* Compact Notion embed layout */
-body {
-	font-size: 12px;
-	line-height: 1.35;
-}
-
-main {
-	max-width: 760px;
-	padding: 10px 16px;
-}
-
-header {
-	margin-bottom: 7px;
-}
-
-header::before {
-	display: none;
-}
-
-header .eyebrow, #status {
-	display: none;
-}
-
-h1 {
-	font-size: 26px;
-	margin: 0 0 3px;
-}
-
-h1::before, h1::after {
-	content: ' ❄ ';
-	font-size: 13px;
-	vertical-align: middle;
-}
-
-#date, #clock {
-	display: inline;
-	font-size: 11px;
-}
-
-#clock::before {
-	content: ' · ';
-}
-
-nav {
-	padding: 3px 0;
-	margin-bottom: 6px;
-}
-
-nav button {
-	padding: 4px 2px;
-	font-size: 11px;
-}
-
-.overview > div {
-	display: flex;
-	align-items: baseline;
-	flex-wrap: wrap;
-	gap: 8px;
-}
-
-h2 {
-	font-size: 19px;
-	margin: 0;
-}
-
-#current {
-	font-size: 11px;
-	margin: 0;
-}
-
-.progress {
-	height: 2px;
-	margin-top: 5px;
-}
-
-#progressText {
-	font-size: 10px;
-	margin: 2px 0 5px;
-}
-
-li {
-	grid-template-columns: 68px minmax(0, 1fr);
-	gap: 7px;
-	padding: 3px 6px;
-}
-
-time {
-	font-size: 11px;
-	padding-top: 0;
-}
-
-li small {
-	display: none;
-}
-
-footer {
-	display: none;
-}
-
-@media (max-width: 420px) {
-	main {
-		padding: 8px;
 	}
 }
