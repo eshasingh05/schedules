@@ -15,44 +15,38 @@ const workMorning = h => [...morning(h), ...parse(`${h}:20|Do makeup
 ${h}:40|Prepare food
 ${h}:55|Chill
 ${h === 5 ? '6:40' : '7:35'}|Go to work
-${h === 5 ? '15:15' : '16:00'}|Leave work`)];
+${h === 5 ? '15:15' : '16:00'}|Go home`)];
 const bed = parse(`21:15|Go to bed
 21:30|Fall asleep`), lateBed = parse(`22:15|Go to bed
 22:30|Fall asleep`);
-const gym = parse(`15:50|Go to gym
-16:45|Leave gym
-17:05|Get in shower`);
-const homeWorkout = parse(`15:40|Get ready to workout
-15:50|Workout
-16:30|Clean up
-16:40|Shower`);
+const gym = parse(`15:50|Gym
+17:05|Shower`);
+const homeWorkout = parse(`15:50|Workout
+16:30|Clean up and shower`);
 const schedules = [
 	[...morning(7), ...parse(`7:30|Make plan for day (grocery list, errands)
 9:00|Go grocery shopping
 10:00|Cook
 13:00|Clean
 15:00|Chill
-17:30|Draw bath
-17:50|Bath
+17:30|Bath
 18:30|Shower
 18:45|Chill`), ...bed],
-	[...workMorning(5), ...gym, ...parse(`17:30|Start Hindi lesson
-18:25|Eat dinner
+	[...workMorning(5), ...gym, ...parse(`17:30|Hindi lesson
+18:25|Dinner
 19:30|Free time`), ...bed],
-	[...workMorning(5), ...homeWorkout, ...parse(`17:00|Eat dinner
-17:45|Leave for singing lesson
-18:30|Leave singing lesson
-18:45|Change into pajamas and free time`), ...bed],
-	[...workMorning(5), ...gym, ...parse(`17:30|Eat dinner
+	[...workMorning(5), ...homeWorkout, ...parse(`17:00|Dinner
+17:45|Singing lesson
+18:45|Chill`), ...bed],
+	[...workMorning(5), ...gym, ...parse(`17:30|Dinner
 18:30|Free time`), ...bed],
 	[...workMorning(5), ...homeWorkout, ...parse(`17:00|Chill / get ready for movie night
 19:00|Movie night
 23:30|Leave movie night / clean up
 24:00|Go to sleep`)],
-	[...workMorning(6), ...parse(`16:35|Go to gym
-17:25|Leave gym
-17:40|Get in shower
-18:00|Eat dinner
+	[...workMorning(6), ...parse(`16:35|Gym
+17:40|Shower
+18:00|Dinner
 19:00|Free time`), ...lateBed],
 	[...morning(7), ...parse(`7:30|Chill
 8:40|Leave for golf
