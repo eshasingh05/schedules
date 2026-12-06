@@ -1,3 +1,99 @@
+:root {
+	color-scheme: light;
+	--bg: #fcfaf4;
+	--ink: #263c32;
+	--muted: #686b62;
+	--red: #8e263b;
+	--green: #24543e;
+	--line: #e2ded2;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--ink);
+	font: 14px/1.5 system-ui, sans-serif;
+}
+
+main {
+	max-width: 640px;
+	margin: auto;
+	padding: 24px 22px;
+}
+
+header {
+	text-align: center;
+	margin-bottom: 18px;
+}
+
+header::before {
+	content: '✧  ❄  ✧';
+	color: var(--red);
+	letter-spacing: .35em;
+	font-size: 19px;
+	display: block;
+	margin-bottom: 8px;
+}
+
+h1, h2 {
+	font-family: Georgia, serif;
+	font-weight: 400;
+	margin: 4px 0;
+}
+
+h1 {
+	font-size: clamp(32px, 7vw, 46px);
+	color: var(--red);
+}
+
+h2 {
+	font-size: 28px;
+}
+
+.eyebrow {
+	font-size: 10px;
+	letter-spacing: .16em;
+	color: var(--green);
+}
+
+p {
+	margin: 4px 0;
+	color: var(--muted);
+}
+
+#clock {
+	font-size: 18px;
+	font-variant-numeric: tabular-nums;
+	color: var(--green);
+}
+
+nav {
+	display: grid;
+	grid-template-columns: repeat(7, 1fr);
+	gap: 4px;
+	padding: 8px 0;
+	border-block: 1px solid var(--line);
+	margin-bottom: 18px;
+}
+
+button {
+	font: inherit;
+	color: var(--green);
+	background: transparent;
+	border: 1px solid transparent;
+	border-radius: 4px;
+	padding: 7px 8px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #eeeae0;
+}
+
 button[aria-pressed=true] {
 	background: var(--red);
 	color: #fff;
