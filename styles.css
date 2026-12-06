@@ -211,3 +211,108 @@ footer::before {
 		gap: 6px;
 	}
 }
+
+/* Compact Notion embed layout */
+body {
+	font-size: 12px;
+	line-height: 1.35;
+}
+
+main {
+	max-width: 760px;
+	padding: 10px 16px;
+}
+
+header {
+	margin-bottom: 7px;
+}
+
+header::before {
+	display: none;
+}
+
+header .eyebrow, #status {
+	display: none;
+}
+
+h1 {
+	font-size: 26px;
+	margin: 0 0 3px;
+}
+
+h1::before, h1::after {
+	content: ' ❄ ';
+	font-size: 13px;
+	vertical-align: middle;
+}
+
+#date, #clock {
+	display: inline;
+	font-size: 11px;
+}
+
+#clock::before {
+	content: ' · ';
+}
+
+nav {
+	padding: 3px 0;
+	margin-bottom: 6px;
+}
+
+nav button {
+	padding: 4px 2px;
+	font-size: 11px;
+}
+
+.overview > div {
+	display: flex;
+	align-items: baseline;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+h2 {
+	font-size: 19px;
+	margin: 0;
+}
+
+#current {
+	font-size: 11px;
+	margin: 0;
+}
+
+.progress {
+	height: 2px;
+	margin-top: 5px;
+}
+
+#progressText {
+	font-size: 10px;
+	margin: 2px 0 5px;
+}
+
+li {
+	grid-template-columns: 68px minmax(0, 1fr);
+	gap: 7px;
+	padding: 3px 6px;
+}
+
+time {
+	font-size: 11px;
+	padding-top: 0;
+}
+
+li small {
+	display: none;
+}
+
+footer {
+	display: none;
+}
+
+@media (max-width: 420px) {
+	main {
+		padding: 8px;
+	}
+}
